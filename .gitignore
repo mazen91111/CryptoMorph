@@ -1,0 +1,6 @@
+*.exe
+*.dll
+*.bin
+.env
+.DS_Store
+
